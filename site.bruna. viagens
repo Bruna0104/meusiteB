@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bruna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Bruna</h1>
+        <p>Meu site muito top!</p>
+
+        <nav>
+            <a href="">Início</a>
+            <a href="">Página 2</a>
+            <a href="">Página 3</a>
+            <a href="">Página 4</a>
+        </nav>
+    </header>
+
+    <section id="row">
+        
+        <aside>
+            <h2>Sobre Mim</h2>
+            <h5>Fotinha</h5>
+
+            <img src="https://i.pravatar.cc/200?img=25" alt="Foto de Perfil" class="fakeimage">
+
+            <p>Minha bio</p>
+
+            <h3>Minha Galeria</h3>
+
+            <img src="https://picsum.photos/300/200?random=1" alt="Imagem da Galeria" class="fakeimage">
+            <img src="https://picsum.photos/300/200?random=2" alt="Imagem da Galeria" class="fakeimage">
+            <img src="https://picsum.photos/300/200?random=3" alt="Imagem da Galeria" class="fakeimage">
+        </aside>
+
+        <main>
+            <article>
+                <h2>TÍTULO DA POSTAGEM</h2>
+                <h5>Bruna, 30 Fev, 2024</h5>
+
+                <img src="https://picsum.photos/700/400?random=4" alt="Imagem da Postagem">
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Quos neque, necessitatibus excepturi asperiores quasi,
+                    quae odio reiciendis nobis omnis eum eos minima perfere
+                    dicta suscipit illum aliquam, hic voluptates recusandae.
+                </p>
+            </article>
+        </main>
+
+    </section>
+
+    <footer>
+        <p>CopyRight - Todos os Direitos Reservados - 2024 | Programe.io</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
